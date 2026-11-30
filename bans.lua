@@ -9,10 +9,6 @@ local player = Players.LocalPlayer
 --// LISTA DE IDs BLOQUEADOS                      \\--
 --// ========================================== \\--
 local BLOCKED_IDS = {
-    111111111,
-    123456789,
-    987654321,
-    12039180380,
 }
 
 --// ========================================== \\--
@@ -22,7 +18,6 @@ local userId = player.UserId
 
 for _, blockedId in ipairs(BLOCKED_IDS) do
     if userId == blockedId then
-        -- Tenta kickar via servidor (funciona em executores)
         player:Kick("youre banned")
         return
     end
