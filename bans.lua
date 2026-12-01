@@ -9,7 +9,7 @@ local player = Players.LocalPlayer
 --// LISTA DE IDs BLOQUEADOS                      \\--
 --// ========================================== \\--
 local BLOCKED_IDS = {
-
+    12039180380,
 }
 
 --// ========================================== \\--
